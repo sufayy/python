@@ -1,0 +1,5 @@
+a=list(map(int,input("Enter first list:").split()))
+b=list(map(int,input("Enter second list:").split()))
+print("same length:",len(a)==len(b))
+print("same sum:",sum(a)==sum(b))
+print("common value:",bool(set(a)&set(b)))
